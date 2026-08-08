@@ -1,0 +1,18 @@
+{
+  "title": "Curriculum",
+  "hero": {
+    "eyebrow": "CURRICULUM",
+    "title": "Play-Based Learning, Rooted in Creativity"
+  },
+  "sections": [
+    { "type": "text", "title": "Our Approach", "body": "Our program blends a play-based learning philosophy with a strong emphasis on emotional and social development, creating a nurturing environment where each child feels seen and valued. Using the Creative Curriculum with an arts-based, bilingual approach, our staff ensures that every interaction fosters both learning and emotional growth." },
+    { "type": "cards", "cols": 3, "title": "What Children Explore Each Day", "items": [
+      { "icon": "🎨", "title": "Arts-Based Learning", "center": true },
+      { "icon": "📘", "title": "Creative Curriculum", "center": true },
+      { "icon": "🌐", "title": "Bilingual: English & Spanish", "center": true },
+      { "icon": "🤝", "title": "Emotional & Social Development", "center": true },
+      { "icon": "🖐️", "title": "Hands-On Play", "center": true },
+      { "icon": "🧭", "title": "Life Skills", "center": true }
+    ]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Services",
+  "hero": {
+    "eyebrow": "PROGRAMS",
+    "title": "Services We Offer",
+    "desc": "Full-time and part-time care for infants through school-age children."
+  },
+  "sections": [
+    { "type": "cards", "cols": 3, "items": [
+      { "icon": "🧒", "title": "Daycare Program", "age": "2 mo – 12 yr", "text": "A bilingual (English/Spanish), play-based daycare program using the Creative Curriculum with an arts-based approach. Offered full-time or part-time, full-year.", "price": "$1,500 – $1,800 / month" },
+      { "icon": "🍼", "title": "Infant Care Program", "age": "6 w – 18 mo", "text": "Individualized infant care in a warm, nurturing setting, with formula and meals provided as needed.", "price": "Contact us for current rates" },
+      { "icon": "🎒", "title": "Before & After Care", "age": "5 yr – 12 yr", "text": "Before and after school care for school-age children in a safe, supervised setting.", "price": "Contact us for current rates" },
+      { "icon": "🕒", "title": "Drop-In Care", "age": "5 yr – 12 yr", "text": "Flexible drop-in child care for school-age children when you need it.", "price": "Contact us for current rates" },
+      { "icon": "🥗", "title": "Nutritious Meals & Snacks", "age": "Daily", "text": "Meals, snacks, and formula are provided daily." },
+      { "icon": "🌐", "title": "Bilingual Learning", "age": "English & Spanish", "text": "Children are naturally exposed to English and Spanish throughout the day." }
+    ]}
+  ]
+}

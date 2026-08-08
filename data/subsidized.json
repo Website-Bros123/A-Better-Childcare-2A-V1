@@ -1,0 +1,16 @@
+{
+  "title": "Financial Assistance",
+  "hero": {
+    "eyebrow": "TUITION HELP",
+    "title": "Financial Assistance Options",
+    "desc": "We proudly help make quality child care accessible to more families."
+  },
+  "sections": [
+    { "type": "cards", "cols": 3, "items": [
+      { "icon": "🍽️", "title": "Free Meals", "text": "Free meals are provided for enrolled children." },
+      { "icon": "👨‍👩‍👧‍👦", "title": "Sibling Discount", "text": "A sibling discount is available for families enrolling more than one child." },
+      { "icon": "📄", "title": "Subsidies & Vouchers", "text": "We accept child care subsidies and vouchers." }
+    ]},
+    { "type": "callout", "text": "Questions about eligibility or financial assistance? Call us at <strong>425-219-2075</strong> and we'll walk you through it." }
+  ]
+}

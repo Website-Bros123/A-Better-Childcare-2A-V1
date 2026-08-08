@@ -1,0 +1,21 @@
+{
+  "title": "Contact Us",
+  "hero": {
+    "eyebrow": "CONTACT",
+    "title": "Ask Us Anything",
+    "desc": "Call or message us to schedule a tour — we'd love to meet your family."
+  },
+  "sections": [
+    { "type": "contact-cards", "items": [
+      { "icon": "📞", "title": "Phone", "text": "425-219-2075" },
+      { "icon": "✉️", "title": "Email", "text": "yaelabccare@outlook.com" },
+      { "icon": "📍", "title": "Visit Us", "text": "19228 25th Dr SE, Bothell, WA 98012" }
+    ]},
+    { "type": "hours", "title": "Day Care Hours", "rows": [
+      { "day": "Monday – Friday", "time": "7:30am – 5:30pm" },
+      { "day": "Saturday", "time": "Closed" },
+      { "day": "Sunday", "time": "Closed" }
+    ]},
+    { "type": "map", "title": "Find Us in Bothell", "address": "19228 25th Dr SE, Bothell, WA 98012", "note": "Contact us for exact directions and parking details." }
+  ]
+}

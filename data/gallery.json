@@ -1,0 +1,11 @@
+{
+  "title": "Gallery",
+  "hero": {
+    "eyebrow": "PHOTO GALLERY",
+    "title": "A Peek Inside Our Days",
+    "desc": "Real moments from our home — parachute play, building blocks, scarves, and magnetic tiles."
+  },
+  "sections": [
+    { "type": "gallery", "items": ["🪁", "🧱", "🧣", "🧲", "🌳", "🍎", "🎨", "🎶"] }
+  ]
+}

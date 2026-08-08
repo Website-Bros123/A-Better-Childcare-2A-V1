@@ -1,0 +1,18 @@
+{
+  "title": "FAQ",
+  "hero": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "desc": "Everything parents ask us most often."
+  },
+  "sections": [
+    { "type": "accordion", "items": [
+      { "q": "What ages do you care for?", "a": "We care for children from 6 weeks to 12 years old, including infants, toddlers, and school-age children." },
+      { "q": "Are you a licensed child care provider?", "a": "Yes — we are a Licensed Child Care Home through Washington State (License #PL-85221)." },
+      { "q": "What are your hours of operation?", "a": "Monday–Friday, 7:30am–5:30pm. Closed Saturday & Sunday." },
+      { "q": "Do you provide meals and snacks?", "a": "Yes — nutritious meals, snacks, and formula are provided daily." },
+      { "q": "What languages do you speak?", "a": "We're bilingual — English and Spanish." },
+      { "q": "Do you offer financial assistance?", "a": "Yes — we accept subsidies and vouchers, and offer free meals and a sibling discount." }
+    ]}
+  ]
+}

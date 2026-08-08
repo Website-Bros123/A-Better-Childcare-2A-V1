@@ -1,0 +1,14 @@
+{
+  "title": "Our Partnership with ABC Care 2",
+  "hero": {
+    "eyebrow": "PARTNERSHIP",
+    "title": "A Better Childcare 2A & ABC Care 2",
+    "desc": "We're proud to partner with ABC Care 2 to support more families across the Bothell & Mill Creek area."
+  },
+  "sections": [
+    { "type": "contact-cards", "items": [
+      { "icon": "🤝", "title": "Our Partner", "text": "ABC Care 2" },
+      { "icon": "📞", "title": "ABC Care 2 Phone", "text": "425-238-2699" }
+    ]}
+  ]
+}

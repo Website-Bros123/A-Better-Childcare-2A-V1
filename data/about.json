@@ -1,0 +1,12 @@
+{
+  "title": "About",
+  "hero": {
+    "eyebrow": "ABOUT",
+    "title": "Meet A Better Childcare 2A",
+    "tagline": "Safe, nurturing childcare where children learn, play, and grow."
+  },
+  "sections": [
+    { "type": "text", "title": "Our Story", "body": "A Better Childcare 2A is a licensed family childcare business that has been serving families since April 2024. We provide a safe, caring, and engaging environment where children can learn, play, and grow. Our child care stands out for its personalized approach to early childhood education, blending a play-based learning philosophy with a strong emphasis on emotional and social development." },
+    { "type": "text", "alt": true, "title": "What We Believe", "body": "ABC Care was created to provide families with a safe, loving, and reliable childcare option where every child feels valued. We believe children learn best through play, hands-on experiences, and positive relationships. Our goal is to partner with families to help children learn, grow, and thrive in a warm, welcoming environment. Our caregivers, including Yael and Diana, are CPR and First Aid certified and ensure every interaction fosters both learning and emotional growth." }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Safety",
+  "hero": {
+    "eyebrow": "TRUST & CARE",
+    "title": "Your Child's Safety Is Our Priority",
+    "desc": "At A Better Childcare 2A, we take every precaution to ensure a secure, nurturing environment for your child."
+  },
+  "sections": [
+    { "type": "cards", "cols": 3, "items": [
+      { "icon": "❤️", "title": "CPR-Certified Staff", "text": "Our caregivers are trained and certified in CPR." },
+      { "icon": "⭐", "title": "First Aid-Certified Staff", "text": "Our caregivers are trained and certified in First Aid." },
+      { "icon": "☀️", "title": "Outdoor Play Space", "text": "Outdoor play space is available for daily active play." },
+      { "icon": "🍼", "title": "Meals & Formula Provided", "text": "Nutritious meals and formula are provided as needed, so you don't have to pack a thing." },
+      { "icon": "🏡", "title": "Small, Personal Setting", "text": "Licensed for up to 12 children, keeping group sizes small and personal." },
+      { "icon": "📋", "title": "Licensed Child Care Home", "text": "A Better Child Care 2A is a Licensed Child Care Home through Washington State (License #PL-85221)." }
+    ]},
+    { "type": "cta", "style": "navy", "title": "Licensed Child Care Home", "text": "We are a Licensed Child Care Home through Washington State, License #PL-85221, licensed for up to 12 children." }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Home",
+  "hero": {
+    "eyebrow": "LICENSED FAMILY CHILD CARE • SINCE 2024",
+    "title": "A Better Childcare 2A",
+    "tagline": "Safe, nurturing childcare where children learn, play, and grow in a caring environment.",
+    "desc": "A Better Childcare 2A is a licensed family childcare business that has been serving families since April 2024. We provide a safe, caring, and engaging environment where children can learn, play, and grow.",
+    "button": "Schedule a Tour",
+    "buttonLink": "/contact",
+    "photoCaption": "5.0 Rating from Bothell Families"
+  },
+  "sections": [
+    { "type": "text", "eyebrow": "WELCOME", "title": "A Warm Place to Learn and Grow", "body": "ABC Care is committed to providing a safe, loving, and engaging environment where children can learn, play, and grow. We look forward to partnering with your family and supporting your child's development every step of the way." },
+    { "type": "gallery-preview", "eyebrow": "GALLERY", "title": "A Peek Inside Our Days", "text": "Real moments from our home — parachute play, building blocks, scarves, and more.", "icons": ["🪁", "🧱", "🧣", "🧲"], "linkText": "See the full photo gallery →", "linkHref": "/gallery" },
+    { "type": "programs", "eyebrow": "PROGRAMS", "title": "We Care for Every Age", "text": "From infants through school age, every child gets individualized attention in a warm, bilingual home.", "pills": ["Infant Care", "Daycare", "Before & After Care", "Drop-In Care"], "button": "View All Services", "buttonLink": "/services" },
+    { "type": "reviews", "eyebrow": "REVIEWS", "title": "What Parents Think", "items": [
+      { "text": "We love it here. They sing and play and do projects. There's lots of learning and good meals/snacks. Life skills are being taught too which I love and it's extremely clean and organized.", "name": "Jordyn P." },
+      { "text": "Wonderful! Love the environment. My child is always excited to show up and learn.", "name": "Vanessa J." },
+      { "text": "My son loves coming to daycare to play with Yael and Diana and has honestly learned so much during his time here.", "name": "Elizabeth M." }
+    ]},
+    { "type": "cta", "style": "navy", "title": "Come See Us in Person", "text": "Call or message us to schedule a visit. We'd love to show you our program and answer any questions you may have.", "button": "Schedule a Tour", "buttonLink": "/contact" }
+  ]
+}
